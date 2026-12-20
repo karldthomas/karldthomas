@@ -43,14 +43,14 @@ A synthetic AWS cloud operations assistant built with Strands and a FastMCP serv
 
 A multi-tenant financial incident investigation agent that gathers tenant-scoped evidence from structured records and semantic documentation, then produces a cited report. Built with Amazon Bedrock AgentCore, Step Functions, and hybrid vector and BM25 retrieval, it demonstrates bounded autonomy, durable recovery from interrupted workflows, and read-only access to financial systems.
 
-## Older Projects
-
-### [Three-Stage Cross-Account Pipeline](https://github.com/karldthomas/service-catalog-framework-with-cross-account-codepipeline/tree/main/three-stage-cross-account-pipeline)
-
-An AWS Service Catalog product demonstrating a three-stage, cross-account infrastructure delivery pipeline with AWS CodePipeline. It shows how a shared-services account can publish infrastructure products for deployment into application accounts, supporting account isolation across delivery environments.
-
 ## Open-source Contributions
 
 ### [QnABot on AWS — Core Developer and Contributor](https://github.com/aws-solutions-library-samples/qnabot-on-aws)
 
 Contributed architecture, reusable capabilities, and upstream enhancements to AWS’s open-source, multi-channel conversational AI solution. Separately led statewide self-service deployments integrating QnABot, Amazon Connect, and Amazon Kendra for high-volume citizen inquiries.
+
+## Older Projects
+
+### [Three-Stage Cross-Account Pipeline](https://github.com/karldthomas/service-catalog-framework-with-cross-account-codepipeline/tree/main/three-stage-cross-account-pipeline)
+
+An AWS Service Catalog product demonstrating a three-stage, cross-account infrastructure delivery pipeline with AWS CodePipeline. It shows how a shared-services account can publish infrastructure products for deployment into application accounts, supporting account isolation across delivery environments.
