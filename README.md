@@ -20,7 +20,7 @@ A tutorial and web app for an AI-assisted employee help desk, built with FastAPI
 
 ### [OpsFusion: AgentCore Multi-Agent Incident Investigation](https://github.com/karldthomas/opsec-agentcore-multiagent-demo)
 
-A synthetic cloud incident investigation console built with Amazon Bedrock AgentCore. Role-scoped telemetry, change, and data specialists investigate in parallel, then an orchestrator reconciles cited evidence into a reviewable analysis. The workflow uses read-only tools and deterministic evaluation.
+A multi-agent orchestration demo for cloud incident investigation, built with Amazon Bedrock AgentCore. An application coordinator runs role-scoped telemetry, change, and data specialists in parallel; an orchestrator then reconciles their cited evidence, identifies gaps, and can request bounded follow-up investigations. The workflow makes the coordination between agents visible, with durable stages, scoped read-only tools, and deterministic evaluation around the agent sessions.
 
 ### [Northstar IT Operations Agent Harness Demo](https://github.com/karldthomas/northstar-agent-harness-demo)
 
