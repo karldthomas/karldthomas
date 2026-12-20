@@ -12,7 +12,7 @@ A reference implementation of an AI-powered Amazon Connect contact center, using
 
 ### [Railroad Repair and Billing Assistant](https://github.com/karldthomas/railcar-repair-langchain-agentcore-demo)
 
-A LangChain-powered web app for documenting synthetic freight-car repairs, researching rail repair references, and reviewing billing drafts. Its research agent uses RAG over curated eCFR and Railinc sources, with optional public web search through Amazon Bedrock AgentCore Gateway. The app extracts repair facts for review, while application code validates billing codes and calculates totals; approvals and bill submissions are simulated, and no real bills are sent.
+A LangChain-powered web app for documenting synthetic freight-car repairs, researching rail repair references, and reviewing billing drafts. Its research agent uses RAG over curated eCFR and Railinc sources, with optional public web search through Amazon Bedrock AgentCore Gateway. Optional RAG evaluations use DeepEval and Ragas to assess answer quality and retrieval, alongside deterministic checks for source coverage and abstention on unsupported pricing questions. The app extracts repair facts for review, while application code validates billing codes and calculates totals; approvals and bill submissions are simulated, and no real bills are sent.
 
 ### [Agentic IT Service Desk: PydanticAI Demo](https://github.com/karldthomas/pydanticai-service-desk-demo)
 
