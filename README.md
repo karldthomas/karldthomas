@@ -4,7 +4,7 @@
 
 I’m Karl Thomas, a principal architect and hands-on builder working at the intersection of **Amazon Connect, customer experience, and AI**. I help organizations turn real customer and business needs into production systems, from shaping the architecture with stakeholders to building and delivering the solution. My work includes AI-enabled contact centers and modern cloud platforms on AWS.
 
-## Project
+## Projects
 
 ### [Amazon Connect + AgentCore RAG Case Management Demo](https://github.com/karldthomas/connect-agentcore-rag-case-management-demo)
 
