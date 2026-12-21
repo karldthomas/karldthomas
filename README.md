@@ -1,6 +1,6 @@
 # Karl Thomas
 
-**Principal Architect · Amazon Connect · Customer Experience · Applied AI · Forward-Deployed Engineering**
+**Principal Software Architect | Applied AI | Forward-Deployed Engineering | AWS & Customer Experience**
 
 I’m Karl Thomas, a principal architect and hands-on builder working at the intersection of **Amazon Connect, customer experience, and AI**. I help organizations turn real customer and business needs into production systems, from shaping the architecture with stakeholders to building and delivering the solution. My work includes AI-enabled contact centers and modern cloud platforms on AWS.
 
