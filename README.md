@@ -10,6 +10,10 @@ I’m Karl Thomas, a principal architect and hands-on builder focused on **appli
 
 A reference implementation of an AI-powered Amazon Connect contact center, using Nova Sonic and Q in Connect for voice conversations and Amazon Bedrock AgentCore Gateway to expose authenticated MCP tools. It grounds resident answers in a Bedrock Knowledge Base and routes confirmed maintenance requests through Connect workflows into Amazon Connect Cases, with authorization checks and human escalation paths.
 
+### [FieldNexis: LangGraph Field Service Dispatch](https://github.com/karldthomas/fieldnexus)
+
+A synthetic field-service dispatch application and hands-on LangGraph tutorial demonstrating parts-aware technician dispatch, model-assisted option ranking, durable workflow execution, and human approval on AWS. Deterministic checks validate qualifications, schedules, parts compatibility, and stock; application-controlled transactions enforce authorization and inventory changes. The deployed console uses synthetic records and supports durable, resumable workflows.
+
 ### [Railroad Repair and Billing Assistant](https://github.com/karldthomas/railcar-repair-langchain-agentcore-demo)
 
 A LangChain-powered web app for documenting synthetic freight-car repairs, researching rail repair references, and reviewing billing drafts. Its research agent uses RAG over curated eCFR and Railinc sources, with optional public web search through Amazon Bedrock AgentCore Gateway. Optional RAG evaluations use DeepEval and Ragas to assess answer quality and retrieval, alongside deterministic checks for source coverage and abstention on unsupported pricing questions. The app extracts repair facts for review, while application code validates billing codes and calculates totals; approvals and bill submissions are simulated, and no real bills are sent.
