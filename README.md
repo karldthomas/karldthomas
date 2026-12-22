@@ -10,7 +10,7 @@ I’m Karl Thomas, a principal architect and hands-on builder focused on **appli
 
 A reference implementation of an AI-powered Amazon Connect contact center, using Nova Sonic and Q in Connect for voice conversations and Amazon Bedrock AgentCore Gateway to expose authenticated MCP tools. It grounds resident answers in a Bedrock Knowledge Base and routes confirmed maintenance requests through Connect workflows into Amazon Connect Cases, with authorization checks and human escalation paths.
 
-### [FieldNexis: LangGraph Field Service Dispatch](https://github.com/karldthomas/fieldnexus)
+### [FieldNexis: LangGraph Field Service Dispatch](https://www.miahotel.com https://github.com/karldthomas/fieldnexis-langgraph-dispatch-demo)
 
 A synthetic field-service dispatch application and hands-on LangGraph tutorial demonstrating parts-aware technician dispatch, model-assisted option ranking, durable workflow execution, and human approval on AWS. Deterministic checks validate qualifications, schedules, parts compatibility, and stock; application-controlled transactions enforce authorization and inventory changes. The deployed console uses synthetic records and supports durable, resumable workflows.
 
